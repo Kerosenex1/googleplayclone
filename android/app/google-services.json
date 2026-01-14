@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545466731341",
+    "project_id": "playclone-28e26",
+    "storage_bucket": "playclone-28e26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545466731341:android:ab1b882c580f3160670504",
+        "android_client_info": {
+          "package_name": "com.example.googleplay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAC1Jd9owL1oQhPBWLio98jH8DhL0TXNEs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
